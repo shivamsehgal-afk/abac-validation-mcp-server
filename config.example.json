@@ -1,0 +1,15 @@
+{
+  "cli": {
+    "type": "claude",
+    "command": "claude",
+    "timeout": 300000
+  },
+  "validation": {
+    "maxFilesPerBatch": 10,
+    "enableProgressNotifications": true
+  },
+  "apiKeys": {
+    "anthropic": "ANTHROPIC_API_KEY_env_variable",
+    "openai": "OPENAI_API_KEY_env_variable"
+  }
+}

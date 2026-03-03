@@ -1,0 +1,32 @@
+{
+  "name": "abac-validation-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for AI-assisted ABAC code validation and business logic checks",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "abac-validation-mcp-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "dev": "tsc && node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "abac",
+    "validation",
+    "ai",
+    "code-review"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.3"
+  }
+}
